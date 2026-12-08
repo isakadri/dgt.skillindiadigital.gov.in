@@ -1,0 +1,466 @@
+
+.marksheet-page {
+  width: 100%;
+  min-height: 75vh;
+  background: #f7f7f7;
+  padding: 52px 2.5%;
+  box-sizing: border-box;
+}
+
+.marksheet-card {
+  width: 100%;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  overflow: visible;
+}
+
+.marksheet-heading {
+  padding: 25px 26px;
+  font-size: 25px;
+  font-weight: 600;
+  color: #626262;
+  border-bottom: 1px solid #eee;
+}
+
+.marksheet-form {
+  padding: 48px 40px 38px;
+}
+
+.marksheet-field {
+  position: relative;
+  margin-bottom: 30px;
+}
+
+.marksheet-field label {
+  position: absolute;
+  top: -9px;
+  left: 16px;
+  padding: 0 6px;
+  background: #ffffff;
+  font-size: 13px;
+  color: #777;
+  z-index: 1;
+}
+
+.marksheet-field input,
+.marksheet-field select {
+  width: 100%;
+  height: 65px;
+  border: 1px solid #dedede;
+  border-radius: 5px;
+  padding: 0 24px;
+  font-size: 18px;
+  color: #555;
+  background: white;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.marksheet-field input:focus,
+.marksheet-field select:focus {
+  border-color: #df760d;
+}
+
+.marksheet-field input::placeholder {
+  color: #999;
+}
+
+.admission-category {
+  margin-bottom: 30px;
+}
+
+.admission-category-label {
+  display: block;
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 12px;
+}
+
+.radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+}
+
+.radio-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  color: #555;
+  cursor: pointer;
+}
+
+.radio-option input[type="radio"] {
+  width: 17px;
+  height: 17px;
+  accent-color: #df760d;
+  cursor: pointer;
+}
+
+.marksheet-button {
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;
+}
+
+.marksheet-button button {
+  min-width: 208px;
+  height: 57px;
+  padding: 0 30px;
+  border: 2px solid #df760d;
+  border-radius: 13px;
+  background: white;
+  color: #df760d;
+  font-size: 19px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.marksheet-button button:hover {
+  background: #df760d;
+  color: white;
+}
+
+.marksheet-button button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.marksheet-error {
+  color: #d32f2f;
+  text-align: center;
+  font-size: 14px;
+}
+.marksheet-success {
+  color: #218838;
+  text-align: center;
+  font-size: 14px;
+}
+
+/* =================================
+   MARKSHEET LISTING TABLE
+================================= */
+
+.marksheet-listing-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.listing-back-btn {
+  padding: 9px 20px;
+  border: 1.5px solid #df760d;
+  border-radius: 10px;
+  background: #fff;
+  color: #df760d;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.listing-back-btn:hover {
+  background: #df760d;
+  color: #fff;
+}
+
+.listing-table-wrapper {
+  padding: 28px 34px 56px;
+  overflow-x: auto;
+}
+
+.listing-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  color: #333;
+}
+
+.listing-table th,
+.listing-table td {
+  padding: 16px 14px;
+  text-align: left;
+  border-bottom: 1px solid #eeeeee;
+  white-space: nowrap;
+}
+
+.listing-table th {
+  font-weight: 600;
+  color: #444;
+  background: #fafafa;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 5px 14px;
+  border-radius: 999px;
+  background: #103ea8;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.action-cell {
+  text-align: center;
+}
+
+.action-menu-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.action-dots-btn {
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  font-weight: 700;
+  color: #555;
+  cursor: pointer;
+  padding: 4px 10px;
+  border-radius: 6px;
+  line-height: 1;
+}
+
+.action-dots-btn:hover {
+  background: #f2f2f2;
+  color: #df760d;
+}
+
+.action-dropdown {
+  display: none;
+  position: absolute;
+  right: 0;
+  top: 100%;
+  min-width: 215px;
+  background: #ffffff;
+  border: 1px solid #e6e6e6;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+  z-index: 50;
+  padding: 6px 0;
+}
+
+.listing-table tbody tr:last-child .action-dropdown {
+  top: auto;
+  bottom: 100%;
+}
+
+.listing-table tbody tr:only-child .action-dropdown {
+  top: 100%;
+  bottom: auto;
+}
+
+.action-menu-wrapper:hover .action-dropdown,
+.action-menu-wrapper.is-open .action-dropdown {
+  display: block;
+}
+
+.action-dropdown-item {
+  display: block;
+  padding: 10px 16px;
+  color: #333;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  text-align: left;
+  white-space: nowrap;
+  transition: background 0.15s, color 0.15s;
+}
+
+.action-dropdown-item:hover {
+  background: #fff0e5;
+  color: #df760d;
+}
+
+.listing-empty {
+  padding: 36px 16px;
+  text-align: center;
+  color: #666;
+  font-size: 16px;
+}
+
+/* =================================
+   TRAINEE DETAILS
+================================= */
+
+.trainee-details-body {
+  padding: 32px 48px 46px;
+}
+
+.trainee-avatar-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 34px;
+}
+
+.trainee-avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  border: 2px solid #df760d;
+  padding: 3px;
+  background: #ffffff;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.trainee-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 50%;
+}
+
+.trainee-details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 48px;
+  row-gap: 14px;
+}
+
+.trainee-details-col {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.trainee-detail-row {
+  display: grid;
+  grid-template-columns: 205px minmax(0, 1fr);
+  gap: 16px;
+  align-items: start;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.trainee-detail-label {
+  font-weight: 700;
+  color: #222222;
+}
+
+.trainee-detail-value {
+  color: #555555;
+  word-break: break-word;
+}
+
+@media (max-width: 900px) {
+  .trainee-details-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =================================
+   LEGACY MARKSHEET DETAILS TABLE
+================================= */
+
+.legacy-marksheet-card {
+  max-width: 1080px;
+  margin: 0 auto;
+}
+
+.legacy-marks-wrapper {
+  margin-top: 32px;
+  overflow-x: auto;
+}
+
+.legacy-marks-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  color: #333333;
+}
+
+.legacy-marks-table th,
+.legacy-marks-table td {
+  padding: 13px 12px;
+  text-align: center;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.legacy-marks-table th {
+  font-weight: 600;
+  color: #444444;
+  background: #fafafa;
+  white-space: nowrap;
+}
+
+.legacy-marks-table td:first-child {
+  text-align: left;
+  font-weight: 500;
+}
+
+.legacy-marks-table td:nth-child(5) {
+  min-width: 210px;
+}
+
+.consolidated-marks-table th {
+  white-space: normal;
+  min-width: 72px;
+  line-height: 1.3;
+}
+
+.consolidated-marks-table td:first-child {
+  text-align: center;
+  font-weight: 400;
+}
+
+.consolidated-marks-table td:nth-child(5) {
+  min-width: auto;
+}
+
+.legacy-marks-total td {
+  font-weight: 600;
+  color: #222222;
+  border-top: 1px solid #dddddd;
+}
+
+.legacy-result-footer {
+  margin-top: 22px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 56px;
+  font-size: 14px;
+  color: #333333;
+}
+
+@media (max-width: 600px) {
+  .marksheet-page {
+    padding: 25px 12px;
+  }
+
+  .marksheet-form {
+    padding: 30px 18px;
+  }
+
+  .listing-table-wrapper {
+    padding: 20px 14px 56px;
+  }
+
+  .trainee-details-body {
+    padding: 24px 18px 32px;
+  }
+
+  .trainee-detail-row {
+    grid-template-columns: 140px minmax(0, 1fr);
+    gap: 10px;
+    font-size: 13px;
+  }
+
+  .marksheet-heading {
+    font-size: 21px;
+  }
+
+  .marksheet-field input,
+  .marksheet-field select {
+    height: 55px;
+    font-size: 16px;
+    padding: 0 15px;
+  }
+}
