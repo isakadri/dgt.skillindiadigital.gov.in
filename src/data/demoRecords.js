@@ -2,7 +2,7 @@ export const marksheetsByYear = {
   "1": {
     totalMax: "700",
     totalSecured: "440",
-    resultDate: "06-Nov-2017",
+    resultDate: "06-Nov-2018",
     papers: [
       {
         paper: "Paper-I",
@@ -42,7 +42,7 @@ export const marksheetsByYear = {
   "2": {
     totalMax: "700",
     totalSecured: "423",
-    resultDate: "30-Nov-2018",
+    resultDate: "30-Nov-2019",
     papers: [
       {
         paper: "Paper-I",
@@ -90,7 +90,7 @@ export const marksheetsByYear = {
   "3": {
     totalMax: "650",
     totalSecured: "379",
-    resultDate: "01-May-2018",
+    resultDate: "01-May-2019",
     papers: [
       {
         paper: "Paper-I",
@@ -137,7 +137,7 @@ export const marksheetsByYear = {
   "4": {
     totalMax: "650",
     totalSecured: "411",
-    resultDate: "30-Nov-2018",
+    resultDate: "30-Nov-2020",
     papers: [
       {
         paper: "Paper-I",
@@ -261,7 +261,7 @@ export const demoRecords = [
   {
     scheme: "CTS",
     prn: "R160827118889",
-    certificateNo: "CERT123456",
+    certificateNo: "CERT118889",
     examType: "Mains",
     admissionYear: "2018",
     academicYears: [1, 2, 3, 4],
@@ -280,7 +280,7 @@ export const demoRecords = [
     nsqfLevel: "N/A",
     credits: "N/A",
     certified: "Yes",
-    certificateIssueDate: "30-Nov-2018",
+    certificateIssueDate: "30-Nov-2020",
     status: "Pass",
     photoUrl: "/Gemini_Generated_Image_7idgvn7idgvn7idg.png",
     pdfUrl: "/marksheets/demo-marksheet.pdf"
@@ -307,7 +307,7 @@ export const demoRecords = [
     nsqfLevel: "N/A",
     credits: "N/A",
     certified: "Yes",
-    certificateIssueDate: "30-Nov-2018",
+    certificateIssueDate: "30-Nov-2020",
     status: "Pass",
     photoUrl: "/Gemini_Generated_Image_7idgvn7idgvn7idg.png",
     pdfUrl: "/marksheets/demo-marksheet.pdf"
