@@ -282,7 +282,7 @@ export const demoRecords = [
     certified: "Yes",
     certificateIssueDate: "30-Nov-2018",
     status: "Pass",
-    photoUrl: "/Gemini_Generated_Image_7idgvn7idgvn7idg",
+    photoUrl: "/Gemini_Generated_Image_7idgvn7idgvn7idg.png",
     pdfUrl: "/marksheets/demo-marksheet.pdf"
   },
   {
@@ -309,7 +309,7 @@ export const demoRecords = [
     certified: "Yes",
     certificateIssueDate: "30-Nov-2018",
     status: "Pass",
-    photoUrl: "/Gemini_Generated_Image_7idgvn7idgvn7idg",
+    photoUrl: "/Gemini_Generated_Image_7idgvn7idgvn7idg.png",
     pdfUrl: "/marksheets/demo-marksheet.pdf"
   },
   {
@@ -336,7 +336,7 @@ export const demoRecords = [
     certified: "Yes",
     certificateIssueDate: "18-Dec-2020",
     status: "Pass",
-    photoUrl: "/Gemini_Generated_Image_7idgvn7idgvn7idg",
+    photoUrl: "/Gemini_Generated_Image_7idgvn7idgvn7idg.png",
     pdfUrl: "/marksheets/demo-marksheet.pdf"
   },
   {
@@ -363,7 +363,7 @@ export const demoRecords = [
     certified: "Yes",
     certificateIssueDate: "10-Nov-2020",
     status: "Pass",
-    photoUrl: "/Gemini_Generated_Image_7idgvn7idgvn7idg",
+    photoUrl: "/Gemini_Generated_Image_7idgvn7idgvn7idg.png",
     pdfUrl: "/marksheets/demo-marksheet.pdf"
   },
   {
@@ -390,7 +390,7 @@ export const demoRecords = [
     certified: "Yes",
     certificateIssueDate: "25-Oct-2019",
     status: "Pass",
-    photoUrl: "/Gemini_Generated_Image_7idgvn7idgvn7idg",
+    photoUrl: "/Gemini_Generated_Image_7idgvn7idgvn7idg.png",
     pdfUrl: "/marksheets/demo-marksheet.pdf"
   }
 ];
