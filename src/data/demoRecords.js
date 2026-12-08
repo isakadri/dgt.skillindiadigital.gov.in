@@ -260,7 +260,7 @@ export const consolidatedMarksheetData = {
 export const demoRecords = [
   {
     scheme: "CTS",
-    prn: "123456789",
+    prn: "R160827118889",
     certificateNo: "CERT123456",
     examType: "Mains",
     admissionYear: "2016",
@@ -314,7 +314,7 @@ export const demoRecords = [
   },
   {
     scheme: "CITL",
-    prn: "234567890",
+    prn: "R160827118889",
     certificateNo: "CERT234567",
     examType: "Mains",
     admissionYear: "2018",
@@ -341,7 +341,7 @@ export const demoRecords = [
   },
   {
     scheme: "RPL",
-    prn: "345678901",
+    prn: "R160827118889",
     certificateNo: "CERT345678",
     examType: "Mains",
     admissionYear: "2019",
@@ -368,7 +368,7 @@ export const demoRecords = [
   },
   {
     scheme: "DST Before 2019",
-    prn: "456789012",
+    prn: "R160827118889",
     certificateNo: "CERT456789",
     examType: "Mains",
     admissionYear: "2017",
