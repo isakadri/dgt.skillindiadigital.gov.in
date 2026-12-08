@@ -283,7 +283,7 @@ export const demoRecords = [
     certificateIssueDate: "30-Nov-2020",
     status: "Pass",
     photoUrl: "/Gemini_Generated_Image_7idgvn7idgvn7idg.png",
-    pdfUrl: "/marksheets/demo-marksheet.pdf"
+    pdfUrl: "/marksheets/NCVTCTSCertificate_R16082711887777.pdf"
   },
   {
     scheme: "CTS",
@@ -310,7 +310,7 @@ export const demoRecords = [
     certificateIssueDate: "30-Nov-2020",
     status: "Pass",
     photoUrl: "/Gemini_Generated_Image_7idgvn7idgvn7idg.png",
-    pdfUrl: "/marksheets/demo-marksheet.pdf"
+    pdfUrl: "/marksheets/NCVTCTSCertificate_R16082711887777.pdf"
   },
   {
     scheme: "CITL",
@@ -337,7 +337,7 @@ export const demoRecords = [
     certificateIssueDate: "18-Dec-2020",
     status: "Pass",
     photoUrl: "/Gemini_Generated_Image_7idgvn7idgvn7idg.png",
-    pdfUrl: "/marksheets/demo-marksheet.pdf"
+    pdfUrl: "/marksheets/NCVTCTSCertificate_R16082711887777.pdf"
   },
   {
     scheme: "RPL",
@@ -364,7 +364,7 @@ export const demoRecords = [
     certificateIssueDate: "10-Nov-2020",
     status: "Pass",
     photoUrl: "/Gemini_Generated_Image_7idgvn7idgvn7idg.png",
-    pdfUrl: "/marksheets/demo-marksheet.pdf"
+    pdfUrl: "/marksheets/NCVTCTSCertificate_R16082711887777.pdf"
   },
   {
     scheme: "DST Before 2018",
@@ -391,6 +391,6 @@ export const demoRecords = [
     certificateIssueDate: "25-Oct-2019",
     status: "Pass",
     photoUrl: "/Gemini_Generated_Image_7idgvn7idgvn7idg.png",
-    pdfUrl: "/marksheets/demo-marksheet.pdf"
+    pdfUrl: "/marksheets/NCVTCTSCertificate_R16082711887777.pdf"
   }
 ];
